@@ -3,6 +3,7 @@
   "displayName": "Still Signed In",
   "version": "0.1.0",
   "description": "Local test kit that checks whether Claude Code or Codex stay signed in after a restart, a token refresh, a revoke, or a server that cuts a login short. Results cover the bundled reference OAuth server only.",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Anthony Mandala",
     "url": "https://mandalarules.com"
