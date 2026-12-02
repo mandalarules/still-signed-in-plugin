@@ -16,5 +16,8 @@
     "oauth",
     "claude-code",
     "codex"
-  ]
+  ],
+  "supportUrl": "https://github.com/mandalarules/still-signed-in/issues",
+  "documentationUrl": "https://github.com/mandalarules/still-signed-in#readme",
+  "privacyPolicyUrl": "https://stillsignedin.com/privacy"
 }
