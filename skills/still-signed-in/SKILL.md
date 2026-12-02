@@ -1,6 +1,6 @@
 ---
 name: still-signed-in
-description: Run the Still Signed In test kit against its reference OAuth MCP server to check whether Claude Code or Codex stay signed in after restart, refresh, revoke, or early token expiry. Use when the user wants to verify MCP client sign-in, OAuth refresh, or token recovery. This skill tests clients against the bundled reference server only; it does not test some other server's OAuth until the harness supports a target URL.
+description: Run the Still Signed In test kit against its reference OAuth MCP server to check whether Claude Code or Codex stay signed in after restart, refresh, revoke, or early token expiry. Use when the user wants to verify MCP client sign-in, OAuth refresh, or token recovery. This skill tests clients against the kit's own reference server (in the full repo) only; it does not test some other server's OAuth until the harness supports a target URL.
 license: MIT
 compatibility: Requires a clone of the full still-signed-in repository, Node.js, Python 3, macOS-style Claude Code and Codex CLIs, and tmux. The reference server binds to 127.0.0.1 only.
 metadata:
@@ -26,7 +26,7 @@ Do not claim the results prove anything about some other MCP server. Do not poin
 
 ## Limits you must keep visible
 
-- Results cover the bundled reference server only.
+- Results cover the kit's own reference server (in the full repo) only.
 - Sign-in approval is simulated by the `open` shim in `shim/` of the full repository. The shim only follows `http://127.0.0.1:8788/authorize...`.
 - Never read or print credential files, access tokens, refresh tokens, or the control token in `logs/control-token.txt`.
 - For Codex, back up the real Codex config first and restore it after the run.
